@@ -15,7 +15,5 @@ I'm transitioning from retail management into IT. I'm used to solving problems u
 ## 📂 Featured work
 - [**Home Lab Projects**](https://github.com/amberterrell-IT/home-lab): hands-on IT and security projects, written up like real support tickets
 
-<!-- TODO: add LinkedIn link
 ## 📫 Connect
-- [LinkedIn](PASTE-YOUR-LINKEDIN-URL-HERE)
--->
+- [LinkedIn](https://www.linkedin.com/in/amberterrell-it)
